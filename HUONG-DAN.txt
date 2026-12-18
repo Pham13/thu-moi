@@ -1,0 +1,1 @@
+Đăng thư mục lên Netlify. Bật Forms / Form detection trong dashboard rồi deploy lại. Kiểm tra gửi thử và xem mục Forms > xac-nhan-tham-du. Mở file cục bộ chỉ xem được giao diện và QR, không gửi được lời nhắn. Kiểm tra cả hai mã QR trước khi chia sẻ.

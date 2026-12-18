@@ -1,0 +1,9 @@
+@charset "utf-8";
+
+textarea[data-fields]::placeholder { color: rgb(125, 31, 42); }
+
+input[data-fields]::placeholder { color: rgb(125, 31, 42); }
+
+[data-btn-submit="true"] { transition: transform 0.15s; }
+
+[data-btn-submit="true"]:active { transform: translateY(4px); }
